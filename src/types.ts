@@ -14,6 +14,8 @@ export interface Variant {
   color: string
   /** optional swatch border, for light swatches that need an outline */
   borderColor?: string
+  /** optional photo swatch; when set, the chip shows this image instead of the flat colour */
+  image?: string
 }
 
 export interface Product {

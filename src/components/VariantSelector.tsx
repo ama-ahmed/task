@@ -18,16 +18,24 @@ export default function VariantSelector({ variants, activeVariantId, onSelect }:
             onClick={() => onSelect(variant.id)}
             aria-pressed={isActive}
             title={variant.label}
-            className={`inline-flex items-center gap-1.5 rounded-full border-[1.5px] py-[3px] pl-1 pr-2 text-[11px] font-medium transition-colors ${
+            className={`inline-flex items-center rounded-chip py-[1px] px-1 text-[10px] font-gilroy-medium transition-shadow ${
               isActive
-                ? 'border-purple bg-purple-tint text-purple'
-                : 'border-card bg-white text-ink hover:border-purple/50'
+                ? 'shadow-chip-active bg-teal-tint text-ink'
+                : 'shadow-chip bg-white text-ink hover:shadow-chip-hover'
             }`}
           >
-            <span
-              className="h-3 w-3 shrink-0 rounded-full border"
-              style={{ background: variant.color, borderColor: variant.borderColor ?? variant.color }}
-            />
+            {variant.image ? (
+              <img
+                src={variant.image}
+                alt=""
+                className="h-6 w-6 shrink-0 rounded-full object-cover"
+              />
+            ) : (
+              <span
+                className="h-3 w-3 shrink-0 rounded-full border"
+                style={{ background: variant.color, borderColor: variant.borderColor ?? variant.color }}
+              />
+            )}
             {variant.label}
           </button>
         )

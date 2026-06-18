@@ -14,23 +14,26 @@
           "badge": "Save 22%",
           "comparePrice": 35.98,
           "price": 27.98,
-          "image": "/img/wyze-cam-v4.svg",
+          "image": "/img/wyze-cam-v4/main.png",
           "variants": [
             {
               "id": "white",
               "label": "White",
               "color": "#FFFFFF",
-              "borderColor": "#CCCCCC"
+              "borderColor": "#CCCCCC",
+              "image": "/img/wyze-cam-v4/white.png"
             },
             {
               "id": "grey",
               "label": "Grey",
-              "color": "#9B9B9B"
+              "color": "#9B9B9B",
+              "image": "/img/wyze-cam-v4/grey.png"
             },
             {
               "id": "black",
               "label": "Black",
-              "color": "#1F1F1F"
+              "color": "#1F1F1F",
+              "image": "/img/wyze-cam-v4/black.png"
             }
           ],
           "initialQuantities": {
@@ -47,18 +50,20 @@
           "badge": "Save 12%",
           "comparePrice": 28.99,
           "price": 23.99,
-          "image": "/img/wyze-cam-pan-v3.svg",
+          "image": "/img/wyze-cam-pan-v3/main.png",
           "variants": [
             {
               "id": "white",
               "label": "White",
               "color": "#FFFFFF",
-              "borderColor": "#CCCCCC"
+              "borderColor": "#CCCCCC",
+              "image": "/img/wyze-cam-pan-v3/white.png"
             },
             {
               "id": "black",
               "label": "Black",
-              "color": "#1F1F1F"
+              "color": "#1F1F1F",
+              "image": "/img/wyze-cam-pan-v3/black.png"
             }
           ],
           "initialQuantities": {
@@ -74,18 +79,20 @@
           "badge": "Save 22%",
           "comparePrice": 89.98,
           "price": 69.98,
-          "image": "/img/wyze-cam-floodlight-v2.svg",
+          "image": "/img/wyze-cam-floodlight-v2/main.png",
           "variants": [
             {
               "id": "white",
               "label": "White",
               "color": "#FFFFFF",
-              "borderColor": "#CCCCCC"
+              "borderColor": "#CCCCCC",
+              "image": "/img/wyze-cam-floodlight-v2/white.png"
             },
             {
               "id": "black",
               "label": "Black",
-              "color": "#1F1F1F"
+              "color": "#1F1F1F",
+              "image": "/img/wyze-cam-floodlight-v2/black.png"
             }
           ],
           "initialQuantities": {
@@ -101,7 +108,7 @@
           "badge": null,
           "comparePrice": null,
           "price": 69.98,
-          "image": "/img/wyze-duo-cam-doorbell.svg",
+          "image": "/img/wyze-duo-cam-doorbell/main.png",
           "variants": null,
           "initialQuantities": {
             "default": 0
@@ -115,18 +122,20 @@
           "badge": null,
           "comparePrice": null,
           "price": 89.98,
-          "image": "/img/wyze-battery-cam-pro.svg",
+          "image": "/img/wyze-battery-cam-pro/main.png",
           "variants": [
             {
               "id": "white",
               "label": "White",
               "color": "#FFFFFF",
-              "borderColor": "#CCCCCC"
+              "borderColor": "#CCCCCC",
+              "image": "/img/wyze-battery-cam-pro/white.png"
             },
             {
               "id": "black",
               "label": "Black",
-              "color": "#1F1F1F"
+              "color": "#1F1F1F",
+              "image": "/img/wyze-battery-cam-pro/black.png"
             }
           ],
           "initialQuantities": {

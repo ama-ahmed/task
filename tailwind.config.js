@@ -19,6 +19,8 @@ export default {
         link: '#0000EE', // "Learn More" native link blue
         savings: '#1E7E34', // green savings text
         panel: '#EDF4FF', // expanded step + review panel background
+        teal: '#0AA288', // selected variant chip border
+        'teal-tint': '#1DF0BB0A', // selected variant chip background
       },
       fontFamily: {
         sans: [
@@ -40,10 +42,14 @@ export default {
         card: '10px',
         btn: '7px',
         panel: '12px',
+        chip: '2px',
       },
       boxShadow: {
         selected: '0 0 0 2px #4E2FD2',
         card: '0 1px 3px rgba(0,0,0,.08), 0 1px 8px rgba(0,0,0,.04)',
+        chip: '0 0 0 0.5px #CCCCCC',
+        'chip-active': '0 0 0 0.5px #0AA288',
+        'chip-hover': '0 0 0 0.5px #0AA28880',
       },
       maxWidth: {
         shell: '1440px',

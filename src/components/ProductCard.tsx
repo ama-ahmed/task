@@ -44,7 +44,7 @@ export default function ProductCard({
       )}
 
       {/* Image (left) */}
-      <div className="flex h-[112px] w-[104px] shrink-0 items-center justify-center sm:w-[116px]">
+      <div className="shrink-0 max-h-[135px] max-w-[100px] flex items-center justify-center self-center">
         <img
           src={product.image}
           alt={product.name}
