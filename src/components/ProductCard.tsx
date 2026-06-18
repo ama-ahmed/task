@@ -79,7 +79,7 @@ export default function ProductCard({
         )}
 
         {/* Footer: stepper + pricing */}
-        <div className="mt-auto flex items-center justify-between gap-2 pt-1.5">
+        <div className="flex items-center justify-between gap-2 pt-1.5">
           <QuantityStepper
             value={currentQty}
             onDecrement={() => onChangeQty(product.id, activeVariantId, -1)}
@@ -88,14 +88,14 @@ export default function ProductCard({
             label={`${product.name} quantity`}
           />
 
-          <div className="flex items-baseline gap-1.5 whitespace-nowrap">
+          <div className="flex flex-col items-baseline gap-0.5 leading-none whitespace-nowrap font-gilroy-regular text-base">
             {product.comparePrice != null && (
-              <span className="text-[11px] text-muted line-through">{money(product.comparePrice)}</span>
+              <span className="text-red line-through">{money(product.comparePrice)}</span>
             )}
             {isFree ? (
-              <span className="text-[14px] font-bold text-purple">FREE</span>
+              <span className="text-purple">FREE</span>
             ) : (
-              <span className="text-[14px] font-bold text-ink">
+              <span className="text-muted">
                 {money(product.price)}
                 {product.isMonthly && <span className="text-[11px] font-normal">/mo</span>}
               </span>

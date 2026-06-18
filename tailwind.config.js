@@ -21,6 +21,10 @@ export default {
         panel: '#EDF4FF', // expanded step + review panel background
         teal: '#0AA288', // selected variant chip border
         'teal-tint': '#1DF0BB0A', // selected variant chip background
+        'red': "#D8392B",
+        'muted': "#575757",
+        'shell': "#E6EBF0",
+        'base': "#F0F4F7"
       },
       fontFamily: {
         sans: [
@@ -32,6 +36,13 @@ export default {
         ],
         'gilroy-medium': [
           'Gilroy-Medium',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'Segoe UI',
+          'sans-serif',
+        ],
+        'gilroy-regular': [
+          'Gilroy-Regular',
           '-apple-system',
           'BlinkMacSystemFont',
           'Segoe UI',

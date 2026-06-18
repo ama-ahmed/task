@@ -296,7 +296,7 @@ export function TruckIcon({ className }: SvgProps) {
 export function GuaranteeBadge({ className }: SvgProps) {
   return (
     <img
-      src="/images/Satisfaction%20Badge-05%201.svg"
+      src="/img/satisfaction-badge.svg"
       alt="100% satisfaction guarantee"
       width={78}
       height={78}
