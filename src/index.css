@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('/Gilroy-SemiBold.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy-Medium';
+  src: url('/Gilroy-Medium.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Native blue "Learn More" links should not pick up Tailwind's reset color */
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer components {
+  /* UPPERCASE eyebrow / step label used in a few places */
+  .eyebrow {
+    @apply font-semibold uppercase text-label;
+    letter-spacing: 0.08em;
+  }
+
+  /*
+   * Product grid: single column on phones, 2 columns on desktop.
+   * A lone trailing card (odd count) is centered to half-width, reproducing
+   * the Figma "2 × 2 + 1 centered" arrangement for the 5 cameras.
+   */
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  @media (min-width: 768px) {
+    .product-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .product-grid > *:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      max-width: calc(50% - 6px);
+      margin-inline: auto;
+    }
+  }
+}

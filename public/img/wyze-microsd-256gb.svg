@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Wyze MicroSD Card (256GB)">
+  <rect width="200" height="200" rx="16" fill="#eef0fb"/>
+  <g transform="translate(76 52) scale(2.0)" fill="none" stroke="#4E2FD2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g>
+  <foreignObject x="14" y="128" width="172" height="58">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:700;color:#4E2FD2;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center;height:100%;">Wyze MicroSD Card (256GB)</div>
+  </foreignObject>
+</svg>

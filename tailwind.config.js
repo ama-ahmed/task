@@ -1,0 +1,54 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        // Design tokens from FIGMA_DESIGN_SPEC.md
+        purple: {
+          DEFAULT: '#4E2FD2', // core/wyze purple — primary accent
+          dark: '#3B22A8', // checkout hover
+          tint: '#F3F0FE', // active variant chip background
+        },
+        ink: '#1F1F1F', // Gray-C/Obsidian — headings / primary text
+        body: '#4B4B4B', // body copy
+        muted: '#717171', // Gray-C/600 — secondary text
+        label: '#484848', // eyebrow / step label text
+        hair: '#E5E5E5', // divider borders between steps
+        card: '#CCCCCC', // default card + stepper border
+        link: '#0000EE', // "Learn More" native link blue
+        savings: '#1E7E34', // green savings text
+        panel: '#EDF4FF', // expanded step + review panel background
+      },
+      fontFamily: {
+        sans: [
+          'Gilroy',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'Segoe UI',
+          'sans-serif',
+        ],
+        'gilroy-medium': [
+          'Gilroy-Medium',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'Segoe UI',
+          'sans-serif',
+        ],
+      },
+      borderRadius: {
+        card: '10px',
+        btn: '7px',
+        panel: '12px',
+      },
+      boxShadow: {
+        selected: '0 0 0 2px #4E2FD2',
+        card: '0 1px 3px rgba(0,0,0,.08), 0 1px 8px rgba(0,0,0,.04)',
+      },
+      maxWidth: {
+        shell: '1440px',
+      },
+    },
+  },
+  plugins: [],
+}

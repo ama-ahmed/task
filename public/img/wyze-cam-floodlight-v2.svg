@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Wyze Cam Floodlight v2">
+  <rect width="200" height="200" rx="16" fill="#eef0fb"/>
+  <g transform="translate(76 52) scale(2.0)" fill="none" stroke="#4E2FD2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><circle cx="12" cy="13" r="3"/></g>
+  <foreignObject x="14" y="128" width="172" height="58">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:700;color:#4E2FD2;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center;height:100%;">Wyze Cam Floodlight v2</div>
+  </foreignObject>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Cam Unlimited">
+  <rect width="200" height="200" rx="16" fill="#eef0fb"/>
+  <g transform="translate(76 52) scale(2.0)" fill="none" stroke="#4E2FD2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></g>
+  <foreignObject x="14" y="128" width="172" height="58">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:700;color:#4E2FD2;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center;height:100%;">Cam Unlimited</div>
+  </foreignObject>
+</svg>
