@@ -33,7 +33,7 @@ export default function AccordionStep({
     <div className={isOpen ? 'mb-2 rounded-card bg-panel px-4' : 'relative after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-bottom after:scale-y-50 after:bg-ink'}>
       {/* "STEP X OF 4" label */}
       <div
-        className={`eyebrow relative pb-1 pt-3 text-xs font-gilroy-medium font-normal [letter-spacing:0.07em] after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-bottom after:scale-y-50 after:bg-ink ${
+        className={`eyebrow relative pb-2 pt-3 text-xs font-gilroy-medium font-normal [letter-spacing:0.07em] after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-bottom after:scale-y-50 after:bg-ink ${
           isOpen ? '-mx-4 px-4' : 'pl-4'
         }`}
       >
@@ -48,7 +48,7 @@ export default function AccordionStep({
         className={`flex w-full items-center gap-2.5 pb-3.5 pt-3.5 text-left ${isOpen ? '' : 'px-4'}`}
       >
         <StepIcon name={step.icon} className="shrink-0 text-ink" />
-        <span className="flex-1 text-[22px] leading-tight text-ink">{step.title}</span>
+        <span className="flex-1 text-[22px] text-ink">{step.title}</span>
         <span className="flex shrink-0 items-center gap-1.5 text-xs font-gilroy-medium text-purple">
           {showCount && <span>{selectedCount} selected</span>}
           {isOpen ? <ChevronUpIcon /> : <ChevronDownIcon />}

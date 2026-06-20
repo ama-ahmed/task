@@ -33,7 +33,7 @@ export default function ProductCard({
   return (
     <div
       className={`relative flex gap-3 rounded-card bg-white p-3.5 transition-shadow ${
-        isSelected ? 'border-2 border-purple/70' : ''
+        isSelected ? 'shadow-[0_0_0_2px] shadow-purple/70' : ''
       }`}
     >
       {/* Discount / marketing badge */}
@@ -55,9 +55,9 @@ export default function ProductCard({
 
       {/* Content (right) */}
       <div className="flex min-w-0 flex-1 flex-col gap-2">
-        <h3 className="text-base leading-tight text-ink">{product.name}</h3>
+        <h3 className="text-base text-ink">{product.name}</h3>
 
-        <p className="text-sm leading-snug font-gilroy-medium text-ink/75">
+        <p className="text-sm !leading-tight font-gilroy-medium text-ink/75">
           {product.description}{' '}
           <a
             href="#learn-more"
@@ -86,9 +86,10 @@ export default function ProductCard({
             onIncrement={() => onChangeQty(product.id, activeVariantId, +1)}
             size="card"
             label={`${product.name} quantity`}
+            disableIncrement={isFree && currentQty === 1}
           />
 
-          <div className="flex flex-col items-baseline gap-0.5 leading-none whitespace-nowrap font-gilroy-regular text-base">
+          <div className="flex flex-col items-baseline gap-0.5 whitespace-nowrap font-gilroy-regular text-base">
             {product.comparePrice != null && (
               <span className="text-red line-through">{money(product.comparePrice)}</span>
             )}

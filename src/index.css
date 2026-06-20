@@ -38,6 +38,10 @@
     font-size: 14px;
     line-height: 1.5;
   }
+/* 
+  body *{
+    line-height: 1 !important;
+  } */
 
   /* Native blue "Learn More" links should not pick up Tailwind's reset color */
   a {
@@ -49,7 +53,7 @@
 @layer components {
   /* UPPERCASE eyebrow / step label used in a few places */
   .eyebrow {
-    @apply font-semibold uppercase text-label;
+    @apply uppercase text-label;
     letter-spacing: 0.08em;
   }
 
