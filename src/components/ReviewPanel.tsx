@@ -52,20 +52,22 @@ export default function ReviewPanel({ groups, totals, onChangeQty, onSave, onChe
           )}
 
           {/* Shipping — always free in this prototype */}
-          <div className="mt-1 border-t border-hair pt-2">
-            <div className="flex items-center gap-2 py-1.5">
-              <TruckIcon className="shrink-0 text-purple" />
-              <span className="flex-1 text-[12px] font-medium text-ink">Fast Shipping</span>
-              <span className="flex items-center gap-1.5">
-                <s className="text-[11px] text-muted">$5.99</s>
-                <span className="text-[12px] font-bold text-purple">FREE</span>
+          <div className="border-t border-divider pt-4">
+            <div className="flex items-center justify-between gap-4">
+              <div className='flex items-center gap-2 flex-1'>
+                <TruckIcon className="shrink-0 text-purple" />
+                <span className="flex-1 text-sm leading-4 font-gilroy-medium text-dark-ink shrink">Fast Shipping</span>
+              </div>
+              <span className="flex flex-col items-center text-sm leading-4">
+                <s className="font-gilroy-medium text-price-difference">$5.99</s>
+                <span className="font-sans text-purple">FREE</span>
               </span>
             </div>
           </div>
         </div>
 
         {/* Summary */}
-        <div className="mt-3.5 flex flex-col gap-2.5 border-t border-hair pt-3.5">
+        <div className="mt-2.5 flex flex-col gap-2">
           <div className="flex items-start gap-2.5">
             <GuaranteeBadge className="shrink-0" />
             <div className="text-lg text-ink font-gilroy-regular flex flex-col gap-0.5">
@@ -142,17 +144,19 @@ function ReviewLineRow({
           {item.name}
           {item.isRequired && ' (Required)'}
         </span>
-        <div className='flex flex-1 justify-end'>
-          <QuantityStepper
-            value={item.qty}
-            onDecrement={() => onChangeQty(item.productId, item.variantId, -1)}
-            onIncrement={() => onChangeQty(item.productId, item.variantId, +1)}
-            size="review"
-            label={`${item.name} quantity`}
-            locked={item.isRequired}
-            buttonClassName='bg-white disabled:border disabled:border-divider disabled:bg-[#F1F1F2] disabled:hover:bg-[#F1F1F2] [&:disabled>svg>path]:fill-muted'
-          />
-        </div>
+        {!item.isMonthly && (
+          <div className='flex flex-1 justify-end'>
+            <QuantityStepper
+              value={item.qty}
+              onDecrement={() => onChangeQty(item.productId, item.variantId, -1)}
+              onIncrement={() => onChangeQty(item.productId, item.variantId, +1)}
+              size="review"
+              label={`${item.name} quantity`}
+              locked={item.isRequired}
+              buttonClassName='bg-white disabled:border disabled:border-divider disabled:bg-[#F1F1F2] disabled:hover:bg-[#F1F1F2] [&:disabled>svg>path]:fill-muted'
+            />
+          </div>
+        )}
       </div>
 
       <span className="flex flex-col shrink-0 items-baseline whitespace-nowrap leading-4 text-sm ">

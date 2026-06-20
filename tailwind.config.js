@@ -27,7 +27,8 @@ export default {
         'base': "#F0F4F7",
         'divider': "#CED6DE",
         'review-label': "#A8B2BD",
-        'price-difference': "#6F7882"
+        'price-difference': "#6F7882",
+        'dark-ink':"#0B0D10",
       },
       fontSize: {
         xs: ['0.75rem', { lineHeight: '1' }],

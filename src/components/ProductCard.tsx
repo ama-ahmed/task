@@ -82,15 +82,17 @@ export default function ProductCard({
         )}
 
         {/* Footer: stepper + pricing */}
-        <div className="flex items-center justify-between gap-2 pt-1.5">
-          <QuantityStepper
-            value={currentQty}
-            onDecrement={() => onChangeQty(product.id, activeVariantId, -1)}
-            onIncrement={() => onChangeQty(product.id, activeVariantId, +1)}
-            size="card"
-            label={`${product.name} quantity`}
-            locked={product.isRequired}
-          />
+        <div className={`flex items-center gap-2 pt-1.5 ${product.isMonthly ? 'justify-end' : 'justify-between'}`}>
+          {!product.isMonthly && (
+            <QuantityStepper
+              value={currentQty}
+              onDecrement={() => onChangeQty(product.id, activeVariantId, -1)}
+              onIncrement={() => onChangeQty(product.id, activeVariantId, +1)}
+              size="card"
+              label={`${product.name} quantity`}
+              locked={product.isRequired}
+            />
+          )}
 
           <div className="flex flex-col items-baseline gap-0.5 whitespace-nowrap font-gilroy-regular text-base">
             {product.comparePrice != null && (
