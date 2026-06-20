@@ -195,6 +195,13 @@ export function useBundleBuilder() {
       }
     }
 
+    // The plan is always shown last in the review list, regardless of step order.
+    const planIndex = groups.findIndex((group) => group.stepId === 'plans')
+    if (planIndex !== -1 && planIndex !== groups.length - 1) {
+      const [planGroup] = groups.splice(planIndex, 1)
+      groups.push(planGroup)
+    }
+
     return groups
   }, [quantities])
 

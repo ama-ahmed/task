@@ -167,36 +167,6 @@
             "default": 1
           },
           "initialSelectedVariant": "default"
-        },
-        {
-          "id": "cam-plus",
-          "name": "Cam Plus",
-          "description": "AI-powered person, vehicle, and pet detection per camera. 14-day cloud storage.",
-          "badge": null,
-          "comparePrice": null,
-          "price": 1.99,
-          "isMonthly": true,
-          "image": "/img/cam-plus.svg",
-          "variants": null,
-          "initialQuantities": {
-            "default": 0
-          },
-          "initialSelectedVariant": "default"
-        },
-        {
-          "id": "free-tier",
-          "name": "Free Tier",
-          "description": "Basic 12-second cloud event clips. No subscription required.",
-          "badge": null,
-          "comparePrice": null,
-          "price": 0,
-          "isMonthly": true,
-          "image": "/img/free-tier.svg",
-          "variants": null,
-          "initialQuantities": {
-            "default": 0
-          },
-          "initialSelectedVariant": "default"
         }
       ]
     },
@@ -235,20 +205,6 @@
           },
           "initialSelectedVariant": "default",
           "isRequired": true
-        },
-        {
-          "id": "wyze-sense-entry",
-          "name": "Wyze Sense Entry Sensor",
-          "description": "Know when doors and windows open or close. Compact and easy to install.",
-          "badge": null,
-          "comparePrice": null,
-          "price": 17.99,
-          "image": "/img/wyze-sense-entry.svg",
-          "variants": null,
-          "initialQuantities": {
-            "default": 0
-          },
-          "initialSelectedVariant": "default"
         }
       ]
     },
@@ -270,34 +226,6 @@
           "variants": null,
           "initialQuantities": {
             "default": 2
-          },
-          "initialSelectedVariant": "default"
-        },
-        {
-          "id": "wyze-outdoor-power",
-          "name": "Wyze Outdoor Power Adapter",
-          "description": "Keep your Wyze Battery Cam Pro permanently powered. Weatherproof cable included.",
-          "badge": null,
-          "comparePrice": null,
-          "price": 14.99,
-          "image": "/img/wyze-outdoor-power.svg",
-          "variants": null,
-          "initialQuantities": {
-            "default": 0
-          },
-          "initialSelectedVariant": "default"
-        },
-        {
-          "id": "wyze-sense-keypad",
-          "name": "Wyze Sense Keypad",
-          "description": "Arm or disarm your home security system with a PIN. Pairs with Wyze Sense Hub.",
-          "badge": null,
-          "comparePrice": null,
-          "price": 39.99,
-          "image": "/img/wyze-sense-keypad.svg",
-          "variants": null,
-          "initialQuantities": {
-            "default": 0
           },
           "initialSelectedVariant": "default"
         }

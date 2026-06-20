@@ -156,7 +156,7 @@ function ReviewLineRow({
       </div>
 
       <span className="flex flex-col shrink-0 items-baseline whitespace-nowrap leading-4 text-sm ">
-        {showCompare && <s className="font-gilroy-medium text-price-difference">{money(lineCompare)}</s>}
+        {showCompare && <s className="font-gilroy-medium text-price-difference">{money(lineCompare)} {item.isMonthly && '/mo'}</s>}
         {isFree ? (
           <span className="font-sans text-purple">FREE</span>
         ) : (
