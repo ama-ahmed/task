@@ -6,7 +6,7 @@ interface Props {
   onIncrement: () => void
   size?: Size
   label?: string
-  disableIncrement?: boolean
+  locked?: boolean
 }
 
 const SIZES: Record<Size, { btn: string }> = {
@@ -20,17 +20,17 @@ export default function QuantityStepper({
   onIncrement,
   size = 'card',
   label = 'quantity',
-  disableIncrement = false,
+  locked = false,
 }: Props) {
   const s = SIZES[size]
-  const disabled = value <= 0
+  const decrementDisabled = locked || value <= 0
 
   return (
     <div className="inline-flex items-center gap-2.5">
       <button
         type="button"
         onClick={onDecrement}
-        disabled={disabled}
+        disabled={decrementDisabled}
         aria-label={`Decrease ${label}`}
         className={`flex items-center justify-center rounded-[4px] disabled:border-2 disabled:border-shell bg-base disabled:bg-white text-ink transition-colors disabled:cursor-not-allowed disabled:hover:bg-transparent group ${s.btn}`}
       >
@@ -43,7 +43,7 @@ export default function QuantityStepper({
       <button
         type="button"
         onClick={onIncrement}
-        disabled={disableIncrement}
+        disabled={locked}
         aria-label={`Increase ${label}`}
         className={`flex items-center justify-center rounded-[4px] disabled:border-2 disabled:border-shell bg-base disabled:bg-white text-ink transition-colors disabled:cursor-not-allowed disabled:hover:bg-transparent group ${s.btn}`}
       >

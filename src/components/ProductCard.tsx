@@ -86,7 +86,7 @@ export default function ProductCard({
             onIncrement={() => onChangeQty(product.id, activeVariantId, +1)}
             size="card"
             label={`${product.name} quantity`}
-            disableIncrement={isFree && currentQty === 1}
+            locked={product.isRequired}
           />
 
           <div className="flex flex-col items-baseline gap-0.5 whitespace-nowrap font-gilroy-regular text-base">
