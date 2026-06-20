@@ -32,7 +32,7 @@ export default function ProductCard({
 
   return (
     <div
-      className={`relative flex gap-3 rounded-card bg-white p-3.5 transition-shadow ${
+      className={`relative flex flex-col xl:flex-row gap-3 rounded-card bg-white p-3.5 transition-shadow ${
         isSelected ? 'shadow-[0_0_0_2px] shadow-purple/70' : ''
       }`}
     >

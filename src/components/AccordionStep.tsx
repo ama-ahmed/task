@@ -58,7 +58,7 @@ export default function AccordionStep({
       {/* Expanded content */}
       {isOpen && (
         <div className="pb-4 pt-5">
-          <div className="product-grid">
+          <div className="grid grid-cols-1 gap-[15px] sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 xl:grid-cols-2">
             {step.products.map((product: Product) => (
               <ProductCard
                 key={product.id}

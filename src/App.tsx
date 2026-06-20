@@ -36,7 +36,7 @@ export default function App() {
         Let&rsquo;s get started!
       </h1>
 
-      <div className="grid grid-cols-1 items-start gap-0 px-4 py-6 lg:grid-cols-[1fr_380px] lg:gap-[34px] lg:px-[60px] lg:py-10">
+      <div className="grid grid-cols-1 items-start gap-0 min-[960px]:px-4 py-6  min-[960px]:pb-6 pb-0 xl:grid-cols-[1fr_380px] lg:gap-[34px] lg:px-[60px] lg:py-10">
         <main className="min-w-0">
           <BundleBuilder
             steps={builder.steps}
@@ -51,7 +51,7 @@ export default function App() {
           />
         </main>
 
-        <aside className="mt-6 lg:sticky lg:top-6 lg:mt-0">
+        <aside className="min-[960px]:mt-6 lg:sticky lg:top-6 lg:mt-0">
           <ReviewPanel
             groups={builder.reviewGroups}
             totals={builder.totals}

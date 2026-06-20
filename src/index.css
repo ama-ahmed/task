@@ -25,6 +25,13 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: 'Gilroy-Bold';
+  src: url('/Gilroy-Bold.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 @layer base {
   html,
@@ -57,25 +64,4 @@
     letter-spacing: 0.08em;
   }
 
-  /*
-   * Product grid: single column on phones, 2 columns on desktop.
-   * A lone trailing card (odd count) is centered to half-width, reproducing
-   * the Figma "2 × 2 + 1 centered" arrangement for the 5 cameras.
-   */
-  .product-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  @media (min-width: 768px) {
-    .product-grid {
-      grid-template-columns: 1fr 1fr;
-    }
-    .product-grid > *:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-      max-width: calc(50% - 6px);
-      margin-inline: auto;
-    }
-  }
 }

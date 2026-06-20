@@ -67,6 +67,13 @@ export default {
           'Segoe UI',
           'sans-serif',
         ],
+        'gilroy-bold': [
+          'Gilroy-Bold',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'Segoe UI',
+          'sans-serif',
+        ],
       },
       borderRadius: {
         card: '10px',
