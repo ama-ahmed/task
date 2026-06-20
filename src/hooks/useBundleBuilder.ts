@@ -164,6 +164,7 @@ export function useBundleBuilder() {
               price: product.price,
               comparePrice: product.comparePrice,
               isMonthly: product.isMonthly ?? false,
+              isRequired: product.isRequired ?? false,
             })
           }
         } else {
@@ -179,6 +180,7 @@ export function useBundleBuilder() {
               price: product.price,
               comparePrice: product.comparePrice,
               isMonthly: product.isMonthly ?? false,
+              isRequired: product.isRequired ?? false,
             })
           }
         }

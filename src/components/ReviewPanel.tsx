@@ -148,6 +148,7 @@ function ReviewLineRow({
             onIncrement={() => onChangeQty(item.productId, item.variantId, +1)}
             size="review"
             label={`${item.name} quantity`}
+            locked={item.isRequired}
           />
         </div>
       </div>

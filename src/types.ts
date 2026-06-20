@@ -83,6 +83,7 @@ export interface ReviewLine {
   price: number
   comparePrice: number | null
   isMonthly: boolean
+  isRequired: boolean
 }
 
 /** Review lines grouped under a category subheading. */
