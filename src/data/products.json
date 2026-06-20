@@ -223,7 +223,7 @@
         },
         {
           "id": "wyze-sense-hub",
-          "name": "Wyze Sense Hub (Required)",
+          "name": "Wyze Sense Hub",
           "description": "The brain of your Wyze sensor ecosystem. Required for all Wyze sensors.",
           "badge": "FREE",
           "comparePrice": 29.92,

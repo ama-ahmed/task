@@ -55,7 +55,10 @@ export default function ProductCard({
 
       {/* Content (right) */}
       <div className="flex min-w-0 flex-1 flex-col gap-2">
-        <h3 className="text-base text-ink">{product.name}</h3>
+        <h3 className="text-base text-ink">
+          {product.name}
+          {product.isRequired && ' (Required)'}
+        </h3>
 
         <p className="text-sm !leading-tight font-gilroy-medium text-ink/75">
           {product.description}{' '}

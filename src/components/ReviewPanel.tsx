@@ -140,6 +140,7 @@ function ReviewLineRow({
         />
         <span className="min-w-0 text-md font-gilroy-medium leading-4 text-ink shrink">
           {item.name}
+          {item.isRequired && ' (Required)'}
         </span>
         <div className='flex flex-1 justify-end'>
           <QuantityStepper
@@ -149,6 +150,7 @@ function ReviewLineRow({
             size="review"
             label={`${item.name} quantity`}
             locked={item.isRequired}
+            buttonClassName='bg-white disabled:border disabled:border-divider disabled:bg-[#F1F1F2] disabled:hover:bg-[#F1F1F2] [&:disabled>svg>path]:fill-muted'
           />
         </div>
       </div>
