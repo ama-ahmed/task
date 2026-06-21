@@ -30,11 +30,29 @@ export default function ProductCard({
 
   const isFree = product.price === 0
 
+  const togglePlan = () => {
+    onChangeQty(product.id, activeVariantId, currentQty > 0 ? -currentQty : 1)
+  }
+
   return (
     <div
+      onClick={product.isMonthly ? togglePlan : undefined}
+      onKeyDown={
+        product.isMonthly
+          ? (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault()
+                togglePlan()
+              }
+            }
+          : undefined
+      }
+      role={product.isMonthly ? 'button' : undefined}
+      tabIndex={product.isMonthly ? 0 : undefined}
+      aria-pressed={product.isMonthly ? isSelected : undefined}
       className={`relative flex flex-col xl:flex-row gap-3 rounded-card bg-white p-3.5 transition-shadow ${
-        isSelected ? 'shadow-[0_0_0_2px] shadow-purple/70' : ''
-      }`}
+        product.isMonthly ? 'cursor-pointer' : ''
+      } ${isSelected ? 'shadow-[0_0_0_2px] shadow-purple/70' : ''}`}
     >
       {/* Discount / marketing badge */}
       {product.badge && (
@@ -64,7 +82,10 @@ export default function ProductCard({
           {product.description}{' '}
           <a
             href="#learn-more"
-            onClick={(e) => e.preventDefault()}
+            onClick={(e) => {
+              e.preventDefault()
+              e.stopPropagation()
+            }}
             className="text-link text-xs underline"
           >
             Learn More
